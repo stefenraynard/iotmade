@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "753775126655",
+    "firebase_url": "https://iotmade-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "iotmade",
+    "storage_bucket": "iotmade.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:753775126655:android:c1ee5e9752492e3ba8f74a",
+        "android_client_info": {
+          "package_name": "com.example.iotmade"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfV1SKtW8JPujExcmQbfmMZktto_yBJP4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
